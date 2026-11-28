@@ -21,4 +21,4 @@ By inviting or using the **Chandra** Discord bot ("the Bot"), you agree to these
 - We reserve the right to restrict or remove access to the Bot for any user or server that abuses the service or violates these terms.
 
 ## 5. Contact
-For questions or removal requests, open an issue at [github.com/mugazhvan/chandra-legal](https://github.com/mugazhvan/chandra-legal/issues).
+For questions or removal requests, email `guyexotic3@gmail.com` or open an issue at [github.com/mugazhvan/chandra-legal](https://github.com/mugazhvan/chandra-legal/issues).

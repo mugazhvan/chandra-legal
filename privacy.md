@@ -20,4 +20,4 @@ To play music and manage queues, Chandra temporarily processes in memory:
 - Hosting infrastructure logs may temporarily record technical error diagnostics (e.g., playback errors) for maintenance.
 
 ## 4. Data Removal
-Because no personal user profiles are stored persistently, leaving a voice channel or stopping playback clears your active queue data. For any privacy inquiries, open an issue at [github.com/mugazhvan/chandra-legal](https://github.com/mugazhvan/chandra-legal/issues).
+Because no personal user profiles are stored persistently, leaving a voice channel or stopping playback clears your active queue data. For any privacy inquiries, email `guyexotic3@gmail.com` or open an issue at [github.com/mugazhvan/chandra-legal](https://github.com/mugazhvan/chandra-legal/issues).
